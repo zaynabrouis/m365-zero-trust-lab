@@ -79,6 +79,12 @@ Goal: connect identity, device, and security signals into one investigation flow
 pip install msal requests
 ```
 
+Or install from:
+
+```bash
+pip install -r requirements.txt
+```
+
 4. Configure environment variables:
 
 ```bash
